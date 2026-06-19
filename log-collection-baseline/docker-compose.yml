@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  app:
+    image: nginx
+    container_name: sample_app
+    ports:
+      - "8080:80"
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
